@@ -1,0 +1,40 @@
+/* =========================================
+   Custom Overrides for ChatCells Project
+   ========================================= */
+
+/* Scrollbar styling (modern browsers) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 100, 100, 0.3);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 100, 100, 0.5);
+}
+
+/* Custom focus outline for accessibility */
+:focus {
+  outline: 2px solid #3b82f6; /* Tailwind blue-500 */
+  outline-offset: 2px;
+}
+
+/* Prevent textarea from being resized manually */
+textarea {
+  resize: none !important;
+}
+
+/* Optional utility for contrast warnings */
+.contrast-warning {
+  color: #b91c1c; /* red-700 */
+  font-size: 0.75rem; /* text-xs */
+  margin-top: 0.25rem;
+}
